@@ -1,0 +1,5 @@
+See `README.md` for complete setup + step-by-step run/upgrade instructions.
+
+Notes for future enhancements:
+- Add a comment section in the Streamlit UI (store comments per blog file).
+- Add another free/low-cost image model option (in addition to the current Gemini image generation path).
